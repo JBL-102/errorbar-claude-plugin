@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "errorbar": {
+      "type": "http",
+      "url": "https://telestarabio.com/errorbar/mcp"
+    }
+  }
+}

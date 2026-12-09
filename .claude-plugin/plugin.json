@@ -1,0 +1,25 @@
+{
+  "name": "errorbar",
+  "displayName": "Errorbar",
+  "version": "0.1.4",
+  "description": "Choose, check and report the right statistical test for lab data, then run it and draw the graph in your Errorbar account.",
+  "author": {
+    "name": "TenTwo Labs LLC",
+    "url": "https://telestarabio.com/errorbar/"
+  },
+  "homepage": "https://telestarabio.com/errorbar/",
+  "repository": "https://github.com/JBL-102/errorbar-claude-plugin",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://telestarabio.com/errorbar/connect/",
+  "supportUrl": "https://telestarabio.com/errorbar/connect/#help",
+  "privacyPolicyUrl": "https://telestarabio.com/errorbar/privacy/",
+  "termsOfServiceUrl": "https://telestarabio.com/errorbar/terms/",
+  "license": "MIT",
+  "keywords": [
+    "statistics",
+    "biology",
+    "psychology",
+    "research",
+    "graphs"
+  ]
+}

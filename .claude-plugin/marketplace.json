@@ -1,0 +1,16 @@
+{
+  "name": "errorbar-claude-plugin",
+  "owner": {
+    "name": "TenTwo Labs LLC"
+  },
+  "metadata": {
+    "description": "Errorbar statistics skill and hosted connector, published by TenTwo Labs LLC."
+  },
+  "plugins": [
+    {
+      "name": "errorbar",
+      "source": "./",
+      "description": "Statistics and editable graphs for lab data, with your Errorbar account."
+    }
+  ]
+}
