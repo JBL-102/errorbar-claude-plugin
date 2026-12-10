@@ -2,10 +2,10 @@
 name: errorbar-statistics
 description: Statistics for lab and experimental data, with or without the Errorbar connector. Use when someone asks which statistical test fits their data or design; wants data analysed, assumptions checked or results graphed; needs results, methods text or a figure legend written; asks you to review an analysis; or when Errorbar tools are connected.
 license: MIT
-compatibility: Works in any assistant that reads Agent Skills. The Errorbar steps need the Errorbar connector (https://telestarabio.com/errorbar/mcp) or the local errorbar-mcp server; without them, the same steps apply with your own reasoning or code.
+compatibility: Works in any assistant that reads Agent Skills. The Errorbar steps need the Errorbar connector or the local errorbar-mcp server; without them, the same steps apply with your own reasoning or code.
 metadata:
   author: TenTwo Labs LLC
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Statistics for lab data
