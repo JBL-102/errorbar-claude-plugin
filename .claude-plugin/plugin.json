@@ -1,7 +1,7 @@
 {
   "name": "errorbar",
   "displayName": "Errorbar",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Choose, check and report the right statistical test for lab data, then run it and draw the graph in your Errorbar account.",
   "author": {
     "name": "TenTwo Labs LLC",

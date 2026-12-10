@@ -3,7 +3,7 @@
 Errorbar is a statistics and graphing app for labs. Its tools come in two forms with the same
 names:
 
-- **The hosted connector** (`https://telestarabio.com/errorbar/mcp`, in Claude and ChatGPT). It
+- **The hosted connector** (in Claude and ChatGPT). It
   works on projects saved in the person's Errorbar account. Every successful change saves to the
   account automatically. It never takes file paths.
 - **The local server** (`errorbar-mcp`, for Claude Code, Codex and other assistants on the

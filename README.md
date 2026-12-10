@@ -15,19 +15,6 @@ Statistics and graphs for lab data. This plugin gives your assistant two things:
 The skill works without the connector too: your assistant then follows the same steps with its
 own reasoning or code.
 
-## Install in Claude Code
-
-Add this public plugin repository and install Errorbar:
-
-```sh
-claude plugin marketplace add JBL-102/errorbar-claude-plugin
-claude plugin install errorbar@errorbar-claude-plugin
-```
-
-Then follow the [connection guide](https://telestarabio.com/errorbar/connect/) to sign in
-with your Errorbar account. Claude directory approval is separate from installing this
-repository in Claude Code.
-
 ## Use it
 
 Ask in your own words, for example:
@@ -40,8 +27,8 @@ Ask in your own words, for example:
 Your assistant asks what the data cannot show (are the groups matched? is each value a different
 animal?), tells you the test and the reason, then runs it.
 
-To run analyses in Errorbar, connect the Errorbar connector and sign in with your Errorbar account
-(a 14-day trial needs no card). At sign-in you choose which of your projects the connection may
+To run analyses in Errorbar, connect the Errorbar connector and sign in with your Errorbar account.
+At sign-in you choose which of your projects the connection may
 use. Sign-up and the connection guide: <https://telestarabio.com/errorbar/connect/>.
 
 ## Data
